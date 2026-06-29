@@ -1,0 +1,99 @@
+{
+  "configVersion": 4,
+  "acknowledgementTag": "acknowledgement-required",
+  "destinations": {
+    "vector": {
+      "folderId": "MQPHWE550BLSB",
+      "folderName": "/Resources/Stock Vectors/"
+    },
+    "photo": {
+      "folderId": "MQPHW66WZ78GG",
+      "folderName": "/Resources/Stock Photos/"
+    }
+  },
+  "sources": [
+    {
+      "id": "vecteezy",
+      "name": "Vecteezy",
+      "sourceTag": "source:vecteezy",
+      "namePrefix": "vecteezy_",
+      "scopeMode": "filename",
+      "addAcknowledgementTag": false,
+      "filenameParse": {
+        "delimiter": "_",
+        "segments": [
+          {
+            "field": "source",
+            "position": 0,
+            "literal": "vecteezy"
+          },
+          {
+            "field": "sourceId",
+            "position": -1,
+            "format": "numeric"
+          },
+          {
+            "field": "slug",
+            "position": 1,
+            "through": -2
+          }
+        ]
+      },
+      "urlTemplates": {
+        "vector": "https://www.vecteezy.com/vector-art/{sourceId}",
+        "photo": "https://www.vecteezy.com/photo/{sourceId}"
+      },
+      "notesTemplate": "sourceID: {sourceId}\ncreator: {creator}\nsourceURL: {sourceUrl}",
+      "match": {
+        "pattern": "(?:^|_)vecteezy_([a-z0-9_]+?)_(\\d{5,})(?:_|$)",
+        "flags": "i"
+      }
+    },
+    {
+      "id": "unsplash",
+      "name": "Unsplash",
+      "sourceTag": "source:unsplash",
+      "namePrefix": "",
+      "scopeMode": "filename",
+      "addAcknowledgementTag": false,
+      "filenameParse": {
+        "delimiter": "-",
+        "segments": [
+          {
+            "field": "source",
+            "position": -1,
+            "literal": "unsplash"
+          },
+          {
+            "field": "creator",
+            "position": 0,
+            "through": -3
+          },
+          {
+            "field": "sourceId",
+            "position": -2,
+            "format": "numeric"
+          }
+        ]
+      },
+      "urlTemplates": {
+        "default": "https://unsplash.com/photos/{sourceId}"
+      },
+      "notesTemplate": "sourceID: {sourceId}\ncreator: {creator}\nsourceURL: {sourceUrl}",
+      "match": {}
+    },
+    {
+      "id": "creative-market",
+      "name": "Creative Market",
+      "sourceTag": "source:creative market",
+      "namePrefix": "",
+      "scopeMode": "folder",
+      "addAcknowledgementTag": false,
+      "filenameParse": null,
+      "urlTemplates": {},
+      "notesTemplate": "sourceID: {sourceId}\ncreator: {creator}\nsourceURL: {sourceUrl}",
+      "match": {}
+    }
+  ],
+  "lastSelectedSourceId": "unsplash"
+}

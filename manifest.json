@@ -1,0 +1,19 @@
+{
+  "id": "ianoff-stock-asset-cleanup",
+  "version": "0.2.0",
+  "platform": "all",
+  "arch": "all",
+  "name": "Stock Asset Cleanup",
+  "logo": "/stock-asset-cleanup.png",
+  "keywords": ["stock", "cleanup", "vecteezy", "license", "duplicate"],
+  "main": {
+    "url": "index.html",
+    "width": 920,
+    "minWidth": 760,
+    "height": 720,
+    "minHeight": 560,
+    "frame": false,
+    "vibrancy": true,
+    "resizable": true
+  }
+}
