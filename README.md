@@ -75,10 +75,10 @@ Settings are saved to `settings.json` beside the plugin manifest.
 Symlink this repo into Eagle's plugin directory (recommended for development):
 
 ```bash
-ln -sfn "/path/to/eagle-stock-asset-cleanup" "$HOME/Library/Application Support/Eagle/Plugins/ianoff-stock-asset-cleanup"
+ln -sfn "/path/to/eagle-stock-asset-cleanup" "$HOME/Library/Application Support/Eagle/Plugins/stock-asset-cleanup"
 ```
 
-Remove the old `ianoff-vecteezy-cleanup` plugin entry/folder if you still have it from the previous name.
+Remove any older plugin symlink folder if you still have one from a previous install (for example `vecteezy-cleanup`).
 
 Restart Eagle or reload the plugin window after updating the symlink.
 
